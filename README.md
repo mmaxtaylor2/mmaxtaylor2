@@ -1,4 +1,4 @@
-# Hi, I'm Max Taylor
+# Hi, I'm Maxwell Taylor
 
 Finance grad (CU Boulder, Leeds School of Business, 2025) based in Washington, DC. I build finance projects that pair FP&A and treasury thinking with Python, SQL and BI tools, and I'm looking for roles in **FP&A, treasury and data analytics**.
 
