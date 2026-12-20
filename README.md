@@ -41,7 +41,6 @@ Work from my time as a Financial Analyst at Fiilin, a Paris sports drink startup
 |---|---|
 | [S&P 500 Analytics Pipeline](https://github.com/mmaxtaylor2/sp500-analytics-pipeline) | PostgreSQL pipeline on 619K rows with a 12-check data quality gate and a Power BI star schema |
 | [Federal Budget Execution Tracker](https://github.com/mmaxtaylor2/federal-budget-execution-tracker) | How fast the Department of Justice obligates its budget, from 10 years of USAspending.gov data (Python, Power BI) |
-| [Comps Scraper](https://github.com/mmaxtaylor2/Comps_Scraper) | Scrapes peer multiples, flags M&A headlines and runs accretion/dilution checks |
 
 ## Macro & Research
 | Project | What it does |
