@@ -29,7 +29,7 @@ Work from my time as a Financial Analyst at Fiilin, a Paris sports drink startup
 ## Treasury & Liquidity
 | Project | What it does |
 |---|---|
-| [13-Week Cash Forecast](https://github.com/mmaxtaylor2/treasury-13-week-cash-forecast) | Weekly cash forecast with automatic revolver draws, lender limit tests and stress cases |
+| [13-Week Cash Forecast](https://github.com/mmaxtaylor2/treasury-13-week-cash-forecast) | Weekly cash forecast with automatic revolver draws, lender limit tests and stress cases (Python, Streamlit, Power BI) |
 | [Liquidity Risk in a Higher-for-Longer World](https://github.com/mmaxtaylor2/Liquidity-Risk-in-a-Higher-for-Longer-Rate-Environment) | United Airlines liquidity under two years of high rates |
 | [2025–2027 Refinancing Wall](https://github.com/mmaxtaylor2/2025-2027-Refinancing-Wall-Risk-Analysis) | Which REITs get hurt most when cheap debt reprices |
 | [Revolver Interest Rate Exposure](https://github.com/mmaxtaylor2/Revolving-Credit-Facility---Interest-Rate-Exposure-Model) | Revolver draws, fees, swap hedge and DSCR under rate shocks |
