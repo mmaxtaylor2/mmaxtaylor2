@@ -8,10 +8,16 @@ Finance grad (CU Boulder, Leeds School of Business, 2025) based in Washington, D
 
 ---
 
+## Fiilin
+Work from my time as a Financial Analyst at Fiilin, a Paris sports drink startup, rebuilt on the company's real sales data.
+
+| Project | What it does |
+|---|---|
+| [Fiilin Gym Expansion Model](https://github.com/mmaxtaylor2/fiilin-gym-expansion-model) | Which partner gyms to open next, using payback, sell-through and stock levels by gym (Python, Excel, Power BI) |
+
 ## FP&A
 | Project | What it does |
 |---|---|
-| [Fiilin Gym Expansion Model](https://github.com/mmaxtaylor2/fiilin-gym-expansion-model) | Which partner gyms to open next for a Paris sports drink startup, built on its real sales data (Python, Power BI) |
 | [Monthly Variance Analysis](https://github.com/mmaxtaylor2/fpna-monthly-variance-analysis) | Budget vs. actual variance bridge with materiality flags (Excel, Python, Power BI) |
 | [SaaS Growth Diagnostic](https://github.com/mmaxtaylor2/SaaS-FP-A-Revenue-Decline-Diagnostic-) | Driver-based SaaS model showing why growth stalls when churn catches up with new adds |
 | [Rolling Forecast Engine](https://github.com/mmaxtaylor2/rolling-forecast-engine) | Reforecasts the rest of the year from actuals with three methods and backtesting |
